@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>New Help Center Request</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f8f9fa;
+      color: #343a40;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      background-color: #ffffff;
+      max-width: 600px;
+      margin: 30px auto;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+    .header {
+      border-bottom: 2px solid #dee2e6;
+      margin-bottom: 20px;
+    }
+    .footer {
+      margin-top: 30px;
+      font-size: 12px;
+      color: #6c757d;
+    }
+    blockquote {
+      background-color: #f1f3f5;
+      padding: 15px;
+      border-left: 4px solid #007bff;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h2>New Help Request Received</h2>
+    </div>
+
+    <p>A user has submitted a help request via the Help Center. Here are the details:</p>
+
+    <p><strong>Name:</strong> {{name}}</p>
+    <p><strong>Email:</strong> {{email}}</p>
+    <p><strong>Subject:</strong> {{subject}}</p>
+
+    <p><strong>Message:</strong></p>
+    <blockquote>{{message}}</blockquote>
+
+    <div class="footer">
+      <p>This is an automated notification from the system.</p>
+    </div>
+  </div>
+</body>
+</html>
